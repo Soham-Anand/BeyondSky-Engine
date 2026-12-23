@@ -1,0 +1,52 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Fastlane / CI artifacts
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Logs
+*.log
+
+# Metal shader intermediates
+*.air
+*.metallib
+*.dSYM
+
+# Engine staging build output
+/.build-engine/
+/SDK/
+/BeyondSky-Racing/Engine/BeyondSky.framework/
+/BeyondSky-Racing/Engine/BeyondSky.xcframework/
+/BeyondSky-Racing/Engine/Source/
+/BeyondSky-Racing/Engine/Shaders/
+
+# Scratch
+/.build-cache/
+/scratch/

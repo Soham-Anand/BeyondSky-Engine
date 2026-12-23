@@ -1,0 +1,523 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		043A24AD21FD10F633C69B13 = {
+			isa = PBXBuildFile;
+			fileRef = 572DC3E8858B12E23AC6E70F /* AppDelegate.swift */;
+		};
+		073927D2B90C8F77D0F7BE45 = {
+			isa = PBXBuildFile;
+			fileRef = B1AF4D00F1EC9F4352CAC401 /* BeyondSky.xcframework */;
+		};
+		3077F173EF801FA42EFE3AE8 = {
+			isa = PBXBuildFile;
+			fileRef = 8E9B47E3829DA15652BEB95C /* Components.swift */;
+		};
+		312D8577D7DB06AAC1896975 = {
+			isa = PBXBuildFile;
+			fileRef = C58A0813BD1FC5EE9A503EDE /* Circuit.swift */;
+		};
+		372968E6EA6A6398AEF2D4A2 = {
+			isa = PBXBuildFile;
+			fileRef = 5E8F92357FB2696A3BB66ED7 /* RaceState.swift */;
+		};
+		3FD62BFD29F911DACA51D84A = {
+			isa = PBXBuildFile;
+			fileRef = A46F9BE7A18912DE9708450C /* fullscreen.metal */;
+		};
+		45F5FDCC115668D7AEE97107 = {
+			isa = PBXBuildFile;
+			fileRef = BA6A5B097B739E42710B9228 /* TelemetryView.swift */;
+		};
+		4A5DEEEE060DF239B768F426 = {
+			isa = PBXBuildFile;
+			fileRef = 122311DECB5637C3A828CC08 /* GameRuntime.swift */;
+		};
+		5DDE59CAA2F7ABF55430E687 = {
+			isa = PBXBuildFile;
+			fileRef = 694F14052AA59DC7C357EBF0 /* overlay.metal */;
+		};
+		639505CF9CE0D1D282F613F6 = {
+			isa = PBXBuildFile;
+			fileRef = B80EA3A671FF8CE47F631C57 /* MetalSurface.swift */;
+		};
+		7715704E7840E06B34BDC7DF = {
+			isa = PBXBuildFile;
+			fileRef = 246540B1625CD1EEF3EE7998 /* main.swift */;
+		};
+		8A575062C82D944A28067D12 = {
+			isa = PBXBuildFile;
+			fileRef = 639E86D96F2267F9AA1E46FF /* BSGame.swift */;
+		};
+		BD20DFA4F04F4CD8AC5B060D = {
+			isa = PBXBuildFile;
+			fileRef = DC5F4E3A882B7036EE72D196 /* RaceHUD.swift */;
+		};
+		BF10526AEB8D33A774BE9327 = {
+			isa = PBXBuildFile;
+			fileRef = 1AEF164AE8161862D920D985 /* sky.metal */;
+		};
+		DA06BAF25857F0808355EDF7 = {
+			isa = PBXBuildFile;
+			fileRef = 1EDCADCB059BA5ECC4351329 /* GameView.swift */;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		087B8D04680A4FAD49456A52 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = "BeyondSky Racing.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		122311DECB5637C3A828CC08 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "GameRuntime.swift";
+			sourceTree = "<group>";
+		};
+		1AEF164AE8161862D920D985 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.metal;
+			path = "sky.metal";
+			sourceTree = "<group>";
+		};
+		1EDCADCB059BA5ECC4351329 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "GameView.swift";
+			sourceTree = "<group>";
+		};
+		246540B1625CD1EEF3EE7998 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "main.swift";
+			sourceTree = "<group>";
+		};
+		572DC3E8858B12E23AC6E70F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "AppDelegate.swift";
+			sourceTree = "<group>";
+		};
+		5E8F92357FB2696A3BB66ED7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "RaceState.swift";
+			sourceTree = "<group>";
+		};
+		639E86D96F2267F9AA1E46FF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "BSGame.swift";
+			sourceTree = "<group>";
+		};
+		694F14052AA59DC7C357EBF0 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.metal;
+			path = "overlay.metal";
+			sourceTree = "<group>";
+		};
+		8E9B47E3829DA15652BEB95C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Components.swift";
+			sourceTree = "<group>";
+		};
+		A46F9BE7A18912DE9708450C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.metal;
+			path = "fullscreen.metal";
+			sourceTree = "<group>";
+		};
+		B1AF4D00F1EC9F4352CAC401 = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.xcframework;
+			name = BeyondSky.xcframework;
+			path = BeyondSky.xcframework;
+			sourceTree = "<group>";
+		};
+		B80EA3A671FF8CE47F631C57 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "MetalSurface.swift";
+			sourceTree = "<group>";
+		};
+		BA6A5B097B739E42710B9228 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "TelemetryView.swift";
+			sourceTree = "<group>";
+		};
+		C58A0813BD1FC5EE9A503EDE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Circuit.swift";
+			sourceTree = "<group>";
+		};
+		DC5F4E3A882B7036EE72D196 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "RaceHUD.swift";
+			sourceTree = "<group>";
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9587B9CA3A52220598824181 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				073927D2B90C8F77D0F7BE45 /* BeyondSky.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		30EF8749315ADA671109AC18 = {
+			isa = PBXGroup;
+			children = (
+				572DC3E8858B12E23AC6E70F /* AppDelegate.swift */,
+				1EDCADCB059BA5ECC4351329 /* GameView.swift */,
+				B80EA3A671FF8CE47F631C57 /* MetalSurface.swift */,
+				BA6A5B097B739E42710B9228 /* TelemetryView.swift */,
+				246540B1625CD1EEF3EE7998 /* main.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		37D899509BE2A9CF1781EA5D = {
+			isa = PBXGroup;
+			children = (
+				639E86D96F2267F9AA1E46FF /* BSGame.swift */,
+				8E9B47E3829DA15652BEB95C /* Components.swift */,
+				122311DECB5637C3A828CC08 /* GameRuntime.swift */,
+			);
+			path = "Game";
+			sourceTree = "<group>";
+		};
+		4784A8C5813F78E8AC8EF084 = {
+			isa = PBXGroup;
+			children = (
+				5E8F92357FB2696A3BB66ED7 /* RaceState.swift */,
+			);
+			path = "Race";
+			sourceTree = "<group>";
+		};
+		6E4EF370D1B26950B52A824A = {
+			isa = PBXGroup;
+			children = (
+				C1ACCFC64912D63F068A2D3E,
+				AD3E76BE7769072ECC2BB564,
+				92F1E963D67166237E761945,
+			);
+			sourceTree = "<group>";
+		};
+		7DFA013D8515D645A273DB28 = {
+			isa = PBXGroup;
+			children = (
+
+			);
+			path = "Vehicle";
+			sourceTree = "<group>";
+		};
+		861197D9DF73B0F24F634DCD = {
+			isa = PBXGroup;
+			children = (
+				C58A0813BD1FC5EE9A503EDE /* Circuit.swift */,
+			);
+			path = "World";
+			sourceTree = "<group>";
+		};
+		92F1E963D67166237E761945 = {
+			isa = PBXGroup;
+			children = (
+				087B8D04680A4FAD49456A52 /* BeyondSky Racing.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD3E76BE7769072ECC2BB564 = {
+			isa = PBXGroup;
+			children = (
+				D73207878C40AB55FFEA3387,
+				B1AF4D00F1EC9F4352CAC401 /* BeyondSky.xcframework */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		BDC609ADE73B1FB4BE934835 = {
+			isa = PBXGroup;
+			children = (
+				DC5F4E3A882B7036EE72D196 /* RaceHUD.swift */,
+			);
+			path = "HUD";
+			sourceTree = "<group>";
+		};
+		C1ACCFC64912D63F068A2D3E = {
+			isa = PBXGroup;
+			children = (
+				30EF8749315ADA671109AC18 /* App */,
+				37D899509BE2A9CF1781EA5D /* Game */,
+				BDC609ADE73B1FB4BE934835 /* HUD */,
+				4784A8C5813F78E8AC8EF084 /* Race */,
+				7DFA013D8515D645A273DB28 /* Vehicle */,
+				861197D9DF73B0F24F634DCD /* World */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		D73207878C40AB55FFEA3387 = {
+			isa = PBXGroup;
+			children = (
+				A46F9BE7A18912DE9708450C /* fullscreen.metal */,
+				694F14052AA59DC7C357EBF0 /* overlay.metal */,
+				1AEF164AE8161862D920D985 /* sky.metal */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3D16ECC3B6CDEDA2B58C42A9 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A11E37653D64365300DAD3C3 /* Build configuration list for PBXNativeTarget "BeyondSky Racing" */;
+			buildPhases = (
+				A4AF819542F14DF58E99E807,
+				9587B9CA3A52220598824181,
+				8AE5C4850E90387E9F5A8226,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "BeyondSky Racing";
+			productName = "BeyondSky Racing";
+			productReference = 087B8D04680A4FAD49456A52 /* BeyondSky Racing.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10FFC779F8A0B0D4028D02B = {
+			isa = PBXProject;
+			attributes = {
+							BuildIndependentTargetsInParallel = 1;
+							LastSwiftUpdateCheck = 1620;
+							LastUpgradeCheck = 1620;
+							TargetAttributes = {
+								3D16ECC3B6CDEDA2B58C42A9 /* BeyondSky Racing */ = {
+									CreatedOnToolsVersion = 1620;
+								};
+							};
+			};
+			buildConfigurationList = 8185E508DE8565FD93545A9B /* Build configuration list for PBXProject "BeyondSky Racing" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6E4EF370D1B26950B52A824A;
+			productRefGroup = 92F1E963D67166237E761945 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3D16ECC3B6CDEDA2B58C42A9 /* BeyondSky Racing */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8AE5C4850E90387E9F5A8226 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A4AF819542F14DF58E99E807 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				043A24AD21FD10F633C69B13 /* AppDelegate.swift */,
+				DA06BAF25857F0808355EDF7 /* GameView.swift */,
+				639505CF9CE0D1D282F613F6 /* MetalSurface.swift */,
+				45F5FDCC115668D7AEE97107 /* TelemetryView.swift */,
+				7715704E7840E06B34BDC7DF /* main.swift */,
+				8A575062C82D944A28067D12 /* BSGame.swift */,
+				3077F173EF801FA42EFE3AE8 /* Components.swift */,
+				4A5DEEEE060DF239B768F426 /* GameRuntime.swift */,
+				BD20DFA4F04F4CD8AC5B060D /* RaceHUD.swift */,
+				372968E6EA6A6398AEF2D4A2 /* RaceState.swift */,
+				312D8577D7DB06AAC1896975 /* Circuit.swift */,
+				3FD62BFD29F911DACA51D84A /* fullscreen.metal */,
+				5DDE59CAA2F7ABF55430E687 /* overlay.metal */,
+				BF10526AEB8D33A774BE9327 /* sky.metal */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		30AFF1DD3F8A4BFD784D71C3 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+							ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A5AA69DD322DCF5B838DF3F8 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+							CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Engine",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "BeyondSky Racing";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.beyondsky.racing;
+				PRODUCT_MODULE_NAME = BeyondSkyRacing;
+				PRODUCT_NAME = "BeyondSky Racing";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		AB5F426640DA6404EC586A43 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+							CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Engine",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "BeyondSky Racing";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.beyondsky.racing;
+				PRODUCT_MODULE_NAME = BeyondSkyRacing;
+				PRODUCT_NAME = "BeyondSky Racing";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		D6DEB3B80E7CBED279F61C9E = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+							ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8185E508DE8565FD93545A9B = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30AFF1DD3F8A4BFD784D71C3 /* Debug */,
+				D6DEB3B80E7CBED279F61C9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A11E37653D64365300DAD3C3 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5AA69DD322DCF5B838DF3F8 /* Debug */,
+				AB5F426640DA6404EC586A43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10FFC779F8A0B0D4028D02B /* Project object */;
+}

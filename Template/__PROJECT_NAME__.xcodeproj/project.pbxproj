@@ -1,0 +1,355 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		0606D88C92A7E5D36984C806 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1273FD7365D0A904774A2AC7 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7CE1E3860845F40AEFED77C;
+			buildPhases = (
+				B64498FCA70ECA0A7FB9B2D4,
+				862C9014AB8CF063C670C8B3,
+				3D4611183A82E4800B5A0124,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = __PROJECT_NAME__;
+			productName = __PROJECT_NAME__;
+			productReference = 7222264DB8AF42B0518C8905;
+			productType = "com.apple.product-type.application";
+		};
+		130106028E0A957C339B201B = {
+			isa = PBXBuildFile;
+			fileRef = 9EC99E4AE54AEE7BA4D1A4F5;
+		};
+		1870D9AAFF39903BAB08424C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		25DB75905DEC73971847ED78 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Engine",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = __PROJECT_NAME__;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = __BUNDLE_ID__;
+				PRODUCT_MODULE_NAME = __MODULE_NAME__;
+				PRODUCT_NAME = __PROJECT_NAME__;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		2AEB93B14E6A545D924E3F3B = {
+			isa = PBXGroup;
+			children = (
+				F6600D6A9864AD980DEE1C7F,
+			);
+			path = Scripts;
+			sourceTree = "<group>";
+		};
+		2B2F4220F35788C881C3756C = {
+			isa = PBXBuildFile;
+			fileRef = 512B20496A051659C5828F11;
+		};
+		2C936E2670DE683C3054EED4 = {
+			isa = PBXBuildFile;
+			fileRef = D531AF5249B4A25144C5A49F;
+		};
+		3359AE0832758AE904A4C5F8 = {
+			isa = PBXBuildFile;
+			fileRef = DCDB0952E53C633F142A83B4;
+		};
+		3D4611183A82E4800B5A0124 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				130106028E0A957C339B201B,
+				2C936E2670DE683C3054EED4,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		40647E1E8490262B4C7C52FE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = main.swift;
+			sourceTree = "<group>";
+		};
+		512B20496A051659C5828F11 = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.xcframework;
+			name = BeyondSky.xcframework;
+			path = BeyondSky.xcframework;
+			sourceTree = "<group>";
+		};
+		5552F27E37DE8DB53D210204 = {
+			isa = PBXBuildFile;
+			fileRef = F6600D6A9864AD980DEE1C7F;
+		};
+		62E7E9662A5AFC0CE9B6E578 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/Engine",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = __PROJECT_NAME__;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = __BUNDLE_ID__;
+				PRODUCT_MODULE_NAME = __MODULE_NAME__;
+				PRODUCT_NAME = __PROJECT_NAME__;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		6BA6655CBB1E8AAA1407F13C = {
+			isa = PBXGroup;
+			children = (
+				A5F3A91A48EB1499D79514F4,
+				40647E1E8490262B4C7C52FE,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7222264DB8AF42B0518C8905 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = __PROJECT_NAME__.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		7397338D2073873CD2830496 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder;
+			path = Optional;
+			sourceTree = "<group>";
+		};
+		78DAC0C31BDAA47F32876825 = {
+			isa = PBXGroup;
+			children = (
+				DCDB0952E53C633F142A83B4,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		847D47F36BED72E3CC10CF9C = {
+			isa = PBXGroup;
+			children = (
+				512B20496A051659C5828F11,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		862C9014AB8CF063C670C8B3 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B2F4220F35788C881C3756C,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88DAEFBE12285BA9DF6518CB = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = FA3EEAC60E468F632A508830;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8B7ECACA04DBC63159BA107D;
+			productRefGroup = C348234852BEC0893302C552;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1273FD7365D0A904774A2AC7,
+			);
+		};
+		8B7ECACA04DBC63159BA107D = {
+			isa = PBXGroup;
+			children = (
+				D531AF5249B4A25144C5A49F,
+				C942D82982DB97663DA93BDA,
+				9EC99E4AE54AEE7BA4D1A4F5,
+				847D47F36BED72E3CC10CF9C,
+				7397338D2073873CD2830496,
+				C348234852BEC0893302C552,
+			);
+			sourceTree = "<group>";
+		};
+		9EC99E4AE54AEE7BA4D1A4F5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder;
+			path = Content;
+			sourceTree = "<group>";
+		};
+		A5F3A91A48EB1499D79514F4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AppDelegate.swift;
+			sourceTree = "<group>";
+		};
+		A7CE1E3860845F40AEFED77C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25DB75905DEC73971847ED78,
+				62E7E9662A5AFC0CE9B6E578,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B64498FCA70ECA0A7FB9B2D4 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF66FD9B00AB124BD5F187E6,
+				F87EDF61E6508685D99A981F,
+				3359AE0832758AE904A4C5F8,
+				5552F27E37DE8DB53D210204,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C348234852BEC0893302C552 = {
+			isa = PBXGroup;
+			children = (
+				7222264DB8AF42B0518C8905,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C942D82982DB97663DA93BDA = {
+			isa = PBXGroup;
+			children = (
+				6BA6655CBB1E8AAA1407F13C,
+				78DAC0C31BDAA47F32876825,
+				2AEB93B14E6A545D924E3F3B,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		D531AF5249B4A25144C5A49F = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.json;
+			path = BeyondSky.project.json;
+			sourceTree = "<group>";
+		};
+		DCDB0952E53C633F142A83B4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GameRuntime.swift;
+			sourceTree = "<group>";
+		};
+		DF66FD9B00AB124BD5F187E6 = {
+			isa = PBXBuildFile;
+			fileRef = A5F3A91A48EB1499D79514F4;
+		};
+		F6600D6A9864AD980DEE1C7F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = GameScript.swift;
+			sourceTree = "<group>";
+		};
+		F87EDF61E6508685D99A981F = {
+			isa = PBXBuildFile;
+			fileRef = 40647E1E8490262B4C7C52FE;
+		};
+		FA3EEAC60E468F632A508830 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0606D88C92A7E5D36984C806,
+				1870D9AAFF39903BAB08424C,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 88DAEFBE12285BA9DF6518CB;
+}

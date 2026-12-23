@@ -1,0 +1,712 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		00E592361A0E6AE302031CE1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ViewportController.swift;
+			sourceTree = "<group>";
+		};
+		02311AB75459CC866F7BAB6B = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 5DD47EF8C5110B080F051CAB;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 43903C2CEF2BCB63B3053168;
+			productRefGroup = ED39E229C86B2444280EDAFC;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 8B33BE04776FC0C7D63011D7;
+					ProjectRef = CEB60C89891838FC4050F6FD;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				04FF56F612F60529C789E908,
+				F6AC1B72E4C6E7147CA15EBA,
+			);
+		};
+		04FF56F612F60529C789E908 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD7E2B18D045A344A1AE6AE3;
+			buildPhases = (
+				90FE9C3C0017535AACB2B00A,
+				931F244FE348240A89F88916,
+				1518946991A25C0D54AD96E5,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE83A622F2304B80D1393ED5,
+			);
+			name = BeyondSkyEditor;
+			productName = BeyondSkyEditor;
+			productReference = 7747CF681103049511F3A5FA;
+			productType = "com.apple.product-type.application";
+		};
+		0593FAC3A2C3AE73025AA121 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AnimatorWindowView.swift;
+			sourceTree = "<group>";
+		};
+		065DFEC9B2B1AF92D81ABDDD = {
+			isa = PBXBuildFile;
+			fileRef = 5B45BA2912185D44ACB7FF47;
+		};
+		0865EB2C25AA2358327D3527 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E52556007600BB137F0C4778,
+				4F4434A451E9CB22A28E67D2,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0C37C68B58106AC4F3D1C1FA = {
+			isa = PBXBuildFile;
+			fileRef = 630F12095D3926E382C2D2D4;
+		};
+		11C291707557D0E4ED8ECED1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Controls.swift;
+			sourceTree = "<group>";
+		};
+		1518946991A25C0D54AD96E5 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E2F2991067F0EB5D9A6D357 = {
+			isa = PBXBuildFile;
+			fileRef = 67F10113D03236B425754BF9;
+		};
+		1F1AC233AE1FA8D61203340D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AnimatorViewportController.swift;
+			sourceTree = "<group>";
+		};
+		22D205618056549EE5B90486 = {
+			isa = PBXBuildFile;
+			fileRef = DBA74D89A7DED8AFEA8B1CE1;
+		};
+		26EB6B4328ABCDF7284D2E29 = {
+			isa = PBXBuildFile;
+			fileRef = C11B340D2F9F29C4F50D6B8C;
+		};
+		2A858A248AF5554082C27D9A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = BrowserPanels.swift;
+			sourceTree = "<group>";
+		};
+		2AA64C6408FDB1C7069DC711 = {
+			isa = PBXBuildFile;
+			fileRef = 2A858A248AF5554082C27D9A;
+		};
+		2E7F499129576349DC731E1B = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31C71972824E3C6D4C9C0280 = {
+			isa = PBXBuildFile;
+			fileRef = 3BD7647C995B417BD487C9B3;
+		};
+		3345160B32C38DDA7E4DD709 = {
+			isa = PBXGroup;
+			children = (
+				F7DB8D6C6F67E0F2C2A9C420,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		3589EDD73D9DF0DA80398456 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CEB60C89891838FC4050F6FD;
+			proxyType = 1;
+			remoteGlobalIDString = 56914BF5B3CE061F57D36145;
+			remoteInfo = BeyondSky;
+		};
+		3BD7647C995B417BD487C9B3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = EditorWindowView.swift;
+			sourceTree = "<group>";
+		};
+		42D8C69607628DC96077FED4 = {
+			isa = PBXBuildFile;
+			fileRef = F7DB8D6C6F67E0F2C2A9C420;
+		};
+		43903C2CEF2BCB63B3053168 = {
+			isa = PBXGroup;
+			children = (
+				835354B497116A210D53A25E,
+				3345160B32C38DDA7E4DD709,
+				9D9B20BB957267D8BD8FF72E,
+				ED39E229C86B2444280EDAFC,
+			);
+			sourceTree = "<group>";
+		};
+		441FFF52BF4E07B565A68E80 = {
+			isa = PBXBuildFile;
+			fileRef = DBA74D89A7DED8AFEA8B1CE1;
+		};
+		4A4BF5629811A98942A9846C = {
+			isa = PBXBuildFile;
+			fileRef = 7630DA4798BB590224FBC89D;
+		};
+		4EEB436E100DE13048C1BCB0 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4F17E0ABA13E2ECC9124FC5A = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(BUILT_PRODUCTS_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "BeyondSky Editor";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.beyondsky.editor;
+				PRODUCT_NAME = "BeyondSky Editor";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		4F4434A451E9CB22A28E67D2 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTING_SEARCH_PATHS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(BUILT_PRODUCTS_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.beyondsky.editor.tests;
+				PRODUCT_NAME = EditorTests;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
+		5A2ECB2383B84D422A7E1DB8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ModesPanel.swift;
+			sourceTree = "<group>";
+		};
+		5B45BA2912185D44ACB7FF47 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = EditorState.swift;
+			sourceTree = "<group>";
+		};
+		5DD47EF8C5110B080F051CAB = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E2224FA89A8952C496C13E6E,
+				4EEB436E100DE13048C1BCB0,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5FBED189604CAD0EDABA2FEA = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SDKLocator.swift;
+			sourceTree = "<group>";
+		};
+		626F0430AB06E319208B525A = {
+			isa = PBXGroup;
+			children = (
+				1F1AC233AE1FA8D61203340D,
+				0593FAC3A2C3AE73025AA121,
+				2A858A248AF5554082C27D9A,
+				11C291707557D0E4ED8ECED1,
+				8D29D83157DF47818DE19454,
+				67F10113D03236B425754BF9,
+				5B45BA2912185D44ACB7FF47,
+				3BD7647C995B417BD487C9B3,
+				5A2ECB2383B84D422A7E1DB8,
+				7E4D287279275DE66A82387B,
+				5FBED189604CAD0EDABA2FEA,
+				C7F1E648705CCC49A8006909,
+				00E592361A0E6AE302031CE1,
+				630F12095D3926E382C2D2D4,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		630F12095D3926E382C2D2D4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = main.swift;
+			sourceTree = "<group>";
+		};
+		67F10113D03236B425754BF9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = EditorApp.swift;
+			sourceTree = "<group>";
+		};
+		6D300D66A4E4569AF38517C9 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(BUILT_PRODUCTS_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "BeyondSky Editor";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.beyondsky.editor;
+				PRODUCT_NAME = "BeyondSky Editor";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		71686364F53122127CE02260 = {
+			isa = PBXBuildFile;
+			fileRef = 1F1AC233AE1FA8D61203340D;
+		};
+		757209CB459BFAC22E30FC0F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ProjectFile.swift;
+			sourceTree = "<group>";
+		};
+		7630DA4798BB590224FBC89D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = EditorSession.swift;
+			sourceTree = "<group>";
+		};
+		7747CF681103049511F3A5FA = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = "BeyondSky Editor.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		78CA64DD2101A855DE68A539 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ProjectGenerator.swift;
+			sourceTree = "<group>";
+		};
+		7DC53FFCEFC9509D445A5388 = {
+			isa = PBXBuildFile;
+			fileRef = 757209CB459BFAC22E30FC0F;
+		};
+		7E4D287279275DE66A82387B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ProjectBrowserView.swift;
+			sourceTree = "<group>";
+		};
+		7FC9F97E853DDC7165ABF43F = {
+			isa = PBXBuildFile;
+			fileRef = C7F1E648705CCC49A8006909;
+		};
+		835354B497116A210D53A25E = {
+			isa = PBXGroup;
+			children = (
+				626F0430AB06E319208B525A,
+				89A6EDFC95DB3B93E243A069,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		859AB14764A99593803319F7 = {
+			isa = PBXBuildFile;
+			fileRef = 78CA64DD2101A855DE68A539;
+		};
+		89A6EDFC95DB3B93E243A069 = {
+			isa = PBXGroup;
+			children = (
+				7630DA4798BB590224FBC89D,
+				A120D99AE07C882DC938B1EC,
+				C11B340D2F9F29C4F50D6B8C,
+				757209CB459BFAC22E30FC0F,
+				78CA64DD2101A855DE68A539,
+				90BD07F7AD58D3199C293366,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		8B33BE04776FC0C7D63011D7 = {
+			isa = PBXGroup;
+			children = (
+				DBA74D89A7DED8AFEA8B1CE1,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8BDEE3867F2B4EBFBEBF50E7 = {
+			isa = PBXBuildFile;
+			fileRef = C11B340D2F9F29C4F50D6B8C;
+		};
+		8D29D83157DF47818DE19454 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DetailsPanel.swift;
+			sourceTree = "<group>";
+		};
+		90BD07F7AD58D3199C293366 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ViewportMath.swift;
+			sourceTree = "<group>";
+		};
+		90FE9C3C0017535AACB2B00A = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71686364F53122127CE02260,
+				D2495647FD72F89C831DC3F8,
+				2AA64C6408FDB1C7069DC711,
+				A59496C174AD2B015A569074,
+				B88E6458E98A3B52843D0258,
+				1E2F2991067F0EB5D9A6D357,
+				065DFEC9B2B1AF92D81ABDDD,
+				31C71972824E3C6D4C9C0280,
+				E22D5AB3884224A0BEE518A1,
+				F8DDDC7279785EEF4AF8CF24,
+				BC6FDBAD4661FA7700150704,
+				7FC9F97E853DDC7165ABF43F,
+				F6D712C1F1CA3418B5EEFEB2,
+				0C37C68B58106AC4F3D1C1FA,
+				E2855FF8E8D83545901C298C,
+				B27AEBE1E4BA2AE339C6FD55,
+				8BDEE3867F2B4EBFBEBF50E7,
+				EFF34FAB333826411661A3F9,
+				859AB14764A99593803319F7,
+				DF9694A18BFDDDD7C60B6FED,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92844D1D23EE650DB914D4EF = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = EditorTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		931F244FE348240A89F88916 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22D205618056549EE5B90486,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94A51EAD7420142C34C3BF2E = {
+			isa = PBXTargetDependency;
+			name = BeyondSky;
+			targetProxy = 3589EDD73D9DF0DA80398456;
+		};
+		9D9B20BB957267D8BD8FF72E = {
+			isa = PBXGroup;
+			children = (
+				CEB60C89891838FC4050F6FD,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A120D99AE07C882DC938B1EC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = MapEditing.swift;
+			sourceTree = "<group>";
+		};
+		A59496C174AD2B015A569074 = {
+			isa = PBXBuildFile;
+			fileRef = 11C291707557D0E4ED8ECED1;
+		};
+		A7CE54081A439BB35C361594 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CEB60C89891838FC4050F6FD;
+			proxyType = 1;
+			remoteGlobalIDString = 56914BF5B3CE061F57D36145;
+			remoteInfo = BeyondSky;
+		};
+		B27AEBE1E4BA2AE339C6FD55 = {
+			isa = PBXBuildFile;
+			fileRef = A120D99AE07C882DC938B1EC;
+		};
+		B88E6458E98A3B52843D0258 = {
+			isa = PBXBuildFile;
+			fileRef = 8D29D83157DF47818DE19454;
+		};
+		BC6FDBAD4661FA7700150704 = {
+			isa = PBXBuildFile;
+			fileRef = 5FBED189604CAD0EDABA2FEA;
+		};
+		C11B340D2F9F29C4F50D6B8C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Picking.swift;
+			sourceTree = "<group>";
+		};
+		C7F1E648705CCC49A8006909 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = SelfTest.swift;
+			sourceTree = "<group>";
+		};
+		CDA7C4F560C67BA6C11052D6 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A4BF5629811A98942A9846C,
+				D540640CC94EA4DF2431A54C,
+				26EB6B4328ABCDF7284D2E29,
+				7DC53FFCEFC9509D445A5388,
+				F824DC111DCCEF65945077F7,
+				D300436ED502E8EB41DF09E6,
+				42D8C69607628DC96077FED4,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEB60C89891838FC4050F6FD = {
+			isa = PBXFileReference;
+			lastKnownFileType = "wrapper.pb-project";
+			path = ../Engine/BeyondSky.xcodeproj;
+			sourceTree = "<group>";
+		};
+		D2495647FD72F89C831DC3F8 = {
+			isa = PBXBuildFile;
+			fileRef = 0593FAC3A2C3AE73025AA121;
+		};
+		D300436ED502E8EB41DF09E6 = {
+			isa = PBXBuildFile;
+			fileRef = 90BD07F7AD58D3199C293366;
+		};
+		D540640CC94EA4DF2431A54C = {
+			isa = PBXBuildFile;
+			fileRef = A120D99AE07C882DC938B1EC;
+		};
+		DBA74D89A7DED8AFEA8B1CE1 = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = BeyondSky.framework;
+			remoteRef = FCCFDDEAA168B0F2479E9A84;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		DD7E2B18D045A344A1AE6AE3 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D300D66A4E4569AF38517C9,
+				4F17E0ABA13E2ECC9124FC5A,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE3B0FC33F353EEFA407EA85 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				441FFF52BF4E07B565A68E80,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE83A622F2304B80D1393ED5 = {
+			isa = PBXTargetDependency;
+			name = BeyondSky;
+			targetProxy = A7CE54081A439BB35C361594;
+		};
+		DF9694A18BFDDDD7C60B6FED = {
+			isa = PBXBuildFile;
+			fileRef = 90BD07F7AD58D3199C293366;
+		};
+		E2224FA89A8952C496C13E6E = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E22D5AB3884224A0BEE518A1 = {
+			isa = PBXBuildFile;
+			fileRef = 5A2ECB2383B84D422A7E1DB8;
+		};
+		E2855FF8E8D83545901C298C = {
+			isa = PBXBuildFile;
+			fileRef = 7630DA4798BB590224FBC89D;
+		};
+		E52556007600BB137F0C4778 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTING_SEARCH_PATHS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(BUILT_PRODUCTS_DIR)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.beyondsky.editor.tests;
+				PRODUCT_NAME = EditorTests;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		ED39E229C86B2444280EDAFC = {
+			isa = PBXGroup;
+			children = (
+				7747CF681103049511F3A5FA,
+				92844D1D23EE650DB914D4EF,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EFF34FAB333826411661A3F9 = {
+			isa = PBXBuildFile;
+			fileRef = 757209CB459BFAC22E30FC0F;
+		};
+		F6AC1B72E4C6E7147CA15EBA = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0865EB2C25AA2358327D3527;
+			buildPhases = (
+				CDA7C4F560C67BA6C11052D6,
+				DE3B0FC33F353EEFA407EA85,
+				2E7F499129576349DC731E1B,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				94A51EAD7420142C34C3BF2E,
+			);
+			name = EditorTests;
+			productName = EditorTests;
+			productReference = 92844D1D23EE650DB914D4EF;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F6D712C1F1CA3418B5EEFEB2 = {
+			isa = PBXBuildFile;
+			fileRef = 00E592361A0E6AE302031CE1;
+		};
+		F7DB8D6C6F67E0F2C2A9C420 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = EditorCoreTests.swift;
+			sourceTree = "<group>";
+		};
+		F824DC111DCCEF65945077F7 = {
+			isa = PBXBuildFile;
+			fileRef = 78CA64DD2101A855DE68A539;
+		};
+		F8DDDC7279785EEF4AF8CF24 = {
+			isa = PBXBuildFile;
+			fileRef = 7E4D287279275DE66A82387B;
+		};
+		FCCFDDEAA168B0F2479E9A84 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CEB60C89891838FC4050F6FD;
+			proxyType = 2;
+			remoteGlobalIDString = C7EBF7DED7763B0E83B6754B;
+			remoteInfo = BeyondSky;
+		};
+	};
+	rootObject = 02311AB75459CC866F7BAB6B;
+}

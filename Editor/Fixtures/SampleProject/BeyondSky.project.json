@@ -1,0 +1,7 @@
+{
+  "bundleIdentifier" : "com.beyondsky.sampleproject",
+  "defaultMap" : "Content/Maps/Main.bsmap",
+  "engineVersion" : "0.2.0",
+  "formatVersion" : 1,
+  "name" : "Sample Project"
+}
