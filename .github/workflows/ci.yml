@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build & Validate
+    runs-on: macos-26
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          if [ -d /Applications/Xcode_27.app ]; then
+            sudo xcode-select -switch /Applications/Xcode_27.app
+          elif [ -d /Applications/Xcode_26.app ]; then
+            sudo xcode-select -switch /Applications/Xcode_26.app
+          fi
+          swift --version
+          xcodebuild -version
+
+      # The architecture is enforced by scripts, not by convention. These must pass
+      # before any code is compiled.
+      - name: Check module layering
+        run: ./Scripts/check-layering.sh
+
+      - name: Check concurrency rules
+        run: ./Scripts/check-concurrency.sh
+
+      - name: Project files are up to date
+        run: |
+          python3 Scripts/gen-projects.py
+          git diff --exit-code -- Engine/BeyondSky.xcodeproj Editor/BeyondSkyEditor.xcodeproj BeyondSky.xcworkspace Template/__PROJECT_NAME__.xcodeproj
+
+      - name: Engine tests
+        run: |
+          xcodebuild test \
+            -workspace BeyondSky.xcworkspace \
+            -scheme BeyondSky \
+            -destination 'platform=macOS'
+
+      - name: Editor tests
+        run: |
+          xcodebuild test \
+            -workspace BeyondSky.xcworkspace \
+            -scheme BeyondSkyEditor \
+            -destination 'platform=macOS'
+
+      - name: Build editor (Release)
+        run: |
+          xcodebuild build \
+            -workspace BeyondSky.xcworkspace \
+            -scheme BeyondSkyEditor \
+            -configuration Release \
+            -destination 'platform=macOS'
