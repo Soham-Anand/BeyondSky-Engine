@@ -1,0 +1,62 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build SDK & Editor Release
+    runs-on: macos-26
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          if [ -d /Applications/Xcode_27.app ]; then
+            sudo xcode-select -switch /Applications/Xcode_27.app
+          elif [ -d /Applications/Xcode_26.app ]; then
+            sudo xcode-select -switch /Applications/Xcode_26.app
+          fi
+          swift --version
+          xcodebuild -version
+
+      - name: Validate scripts & tests
+        run: |
+          ./Scripts/check-layering.sh
+          ./Scripts/check-concurrency.sh
+          xcodebuild test -workspace BeyondSky.xcworkspace -scheme BeyondSky -destination 'platform=macOS'
+          xcodebuild test -workspace BeyondSky.xcworkspace -scheme BeyondSkyEditor -destination 'platform=macOS'
+
+      - name: Build SDK & Package Release Archives
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          ./Scripts/build-sdk.sh Release
+
+          mkdir -p dist
+          ditto -c -k --sequesterRsrc --keepParent SDK "dist/BeyondSky-SDK-${TAG}.zip"
+
+          xcodebuild build \
+            -workspace BeyondSky.xcworkspace \
+            -scheme BeyondSkyEditor \
+            -configuration Release \
+            -destination 'platform=macOS' \
+            -derivedDataPath .derived-release
+
+          APP_PATH=".derived-release/Build/Products/Release/BeyondSky Editor.app"
+          ditto -c -k --sequesterRsrc --keepParent "$APP_PATH" "dist/BeyondSky-Editor-${TAG}-macOS.zip"
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" dist/*.zip \
+            --title "BeyondSky Engine ${GITHUB_REF_NAME}" \
+            --generate-notes
